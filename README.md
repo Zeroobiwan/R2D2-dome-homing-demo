@@ -18,7 +18,7 @@ The software reports position and sensor values over USB Serial every 100 ms.
 
 ## Hardware required
 
-- Seeed Studio XIAO ESP32-C6
+- Seeed Studio XIAO ESP32-C6 -> You don't need this exact ESP32, every ESP32 should work. 
 - USB-C data cable
 - SyRen 10 or compatible SyRen motor driver
 - One 12 V or otherwise appropriate dome drive motor
