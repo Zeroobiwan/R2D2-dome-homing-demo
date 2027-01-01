@@ -2,8 +2,8 @@
 
 This PlatformIO project is a beginner-friendly test firmware for an R2-D2-style rotating dome. It runs on a Seeed Studio XIAO ESP32-C6 and controls a SyRen motor driver while reading the dome position from two reflective sensors.
 
-#You NEED some experience with ESP32 and programming. It's not a plug-and-play project; you have to make some changes to the code depending on how you want to use it.
-#You NEED to make your own topRing with mounts for the lazy susan you use and the sensors. There are differences in dimensions!
+# You NEED some experience with ESP32 and programming. It's not a plug-and-play project; you have to make some changes to the code depending on how you want to use it.
+# You NEED to make your own topRing with mounts for the lazy susan you use and the sensors. There are differences in dimensions!
 
 The firmware:
 
