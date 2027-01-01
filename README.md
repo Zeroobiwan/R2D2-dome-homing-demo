@@ -2,6 +2,9 @@
 
 This PlatformIO project is a beginner-friendly test firmware for an R2-D2-style rotating dome. It runs on a Seeed Studio XIAO ESP32-C6 and controls a SyRen motor driver while reading the dome position from two reflective sensors.
 
+# You NEED some experience with esp32 and programming. It's not a plug and play project, you have to make some changes to the code depending how you want to use it. 
+# You NEED too make your own topRing with mounts for the lazy susan you use and the sensors. There are differences on dimensions!
+
 The firmware:
 
 1. Starts by rotating the dome slowly until the magnetic home switch detects the magnet.
@@ -24,6 +27,12 @@ The software reports position and sensor values over USB Serial every 100 ms.
 - Normally open magnetic switch for the home position, such as a reed switch or magnetic Hall switch
 - Wires, power connectors, fuse, and emergency-stop switch
 - Optional oscilloscope or logic analyzer for debugging
+
+Used in this project:
+- two Pololu QTR-HD-01RC
+- one Festo SME-8-K5-LED-24 175404 magnetic switch
+- one 6mm magnet
+I ordered the Pololu sensors, I had the Festo switch from an old machine, there are cheaper alternatives!  
 
 Do not power the motor or motor driver from the XIAO ESP32-C6.
 
